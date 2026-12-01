@@ -703,7 +703,7 @@ EOF
         elif [[ "${BASH_REMATCH[3]}" != 0 ]]; then
             info "Estimated total datafile size: ${BASH_REMATCH[2]} GB (uses creation size for ${BASH_REMATCH[3]} datafiles)."
         else
-            info "Estimated total size of restored datafiles: approximately ${BASH_REMATCH[2]} GB."
+            info "Estimated total size of restored datafiles: ${BASH_REMATCH[2]} GB."
         fi
     else
         printf '%s\n' "$result" >>"$LOG_FILE"
@@ -787,7 +787,7 @@ EOF
             }
             if (failed || !(count || proxies)) exit 1
             if (proxies)
-                printf "Estimated datafile restore volume: %.2f GB (%d backup sets, %d proxy copies at recorded datafile size).\n", bytes/1e9, count, proxies
+                printf "Estimated datafile restore volume: %.2f GB (Preview: %d backup sets, %d proxy copies).\n", bytes/1e9, count, proxies
             else
                 printf "Estimated NetBackup read volume for a full datafile restore: %.2f GB (%d backup sets).\n", bytes/1e9, count
             if (speed ~ /^[0-9]+([.][0-9]+)?$/ && speed+0 > 0)
