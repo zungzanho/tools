@@ -488,7 +488,7 @@ EOF
 confirm_latest_target() {
     local answer=""
     if [[ "$ARCHIVE_BACKUP_TIME" != UNKNOWN ]]; then
-        printf 'Use %s as the recovery target? [y/N]: ' "$ARCHIVE_BACKUP_TIME"
+        printf ' Use %s as the recovery target? [y/N]: ' "$ARCHIVE_BACKUP_TIME"
         read -r answer || answer=""
         case "$answer" in
             y|Y|yes|YES|Yes)
