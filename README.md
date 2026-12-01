@@ -30,20 +30,20 @@ For **single instance on ASM → RAC on ASM**, the original-path branch can perf
 Run these commands from the directory containing the script. Bash can be invoked directly. The `sh` entry point also hands execution to Bash.
 
 ```bash
-bash ./nbu_oracle_auto_restore2.4.3.sh --help
+sh ./nbu_oracle_auto_restore2.4.3.sh --help
 
 # Latest recovery, original paths. This also applies to eligible ASM restores.
-bash ./nbu_oracle_auto_restore2.4.3.sh -sourceclient prod-db01 -sid RESTORE1
+sh ./nbu_oracle_auto_restore2.4.3.sh -sourceclient prod-db01 -sid RESTORE1
 
 # Point-in-time recovery using an explicit target PFILE
 ora_pfile=/u01/restore/initRESTORE1.ora \
-  bash ./nbu_oracle_auto_restore2.4.3.sh \
+  sh ./nbu_oracle_auto_restore2.4.3.sh \
   -sourceclient prod-db01 -sid RESTORE1 -policy ORACLE_PROD \
   -recovertime "11/30/2026 13:40:50"
 
 # Redirect to an existing filesystem directory
 datafile_path=/restore/RESTORE1 ora_pfile=/u01/restore/initRESTORE1.ora \
-  bash ./nbu_oracle_auto_restore2.4.3.sh \
+  sh ./nbu_oracle_auto_restore2.4.3.sh \
   -sourceclient prod-db01 -sid RESTORE1
 ```
 
