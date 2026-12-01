@@ -327,6 +327,7 @@ select_controlfile() {
     CONTROLFILE_TIME="${CONTROLFILE_TIMES[$CONTROLFILE_INDEX]}"
     info "Selected control file: ${CNTRLFILE_BAKSET}"
     info "Control file NetBackup timestamp: ${CONTROLFILE_TIME}"
+    sleep 2
 }
 
 # Build the control file inventory for the source client and select the first candidate.
@@ -386,6 +387,7 @@ find_control_file() {
             break
         done
     fi
+    sleep 3
     select_controlfile
 }
 
