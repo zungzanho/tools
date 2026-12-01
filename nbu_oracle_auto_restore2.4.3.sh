@@ -703,7 +703,7 @@ EOF
         elif [[ "${BASH_REMATCH[3]}" != 0 ]]; then
             info "Estimated total datafile size: ${BASH_REMATCH[2]} GB (uses creation size for ${BASH_REMATCH[3]} datafiles)."
         else
-            info "Total restored datafile size: ${BASH_REMATCH[2]} GB."
+            info "Estimated total size of restored datafiles: approximately ${BASH_REMATCH[2]} GB."
         fi
     else
         printf '%s\n' "$result" >>"$LOG_FILE"
