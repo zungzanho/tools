@@ -8,9 +8,9 @@
 ## Notes:
 ##   - Supports in-place restore and redirected restore.
 ##   - Supports latest restore and point-in-time recovery (PITR).
-##   - Redirected restore can rename redo members and clear redo groups after restore.
-## Disclaimer:
-##   - Testing and learning use only. Review and validate carefully before any production use.
+##   - Redirected restore auto-renames redo log members and clears redo log groups afterwards.
+## Disclaimer
+##   - For testing and learning. Review and validate before production use.
 ###################################################################################################################################
 # Keep the legacy "sh script.sh"
 if [ -z "${BASH_VERSION:-}" ]; then
